@@ -1,0 +1,84 @@
+{
+  "system": "toon-1",
+  "id": "ngozi",
+  "name": "Ngozi",
+  "role": "course rep (200L Microbiology)",
+  "age_range": "19-21",
+  "gender": "female",
+  "height_m": 1.7,
+  "skin": "medium_deep",
+  "body": {
+    "preset": "student",
+    "bust": 0.4
+  },
+  "head": {
+    "shape": "block"
+  },
+  "face": {
+    "nose": "none",
+    "brow": "arched",
+    "iris": "#0b0706"
+  },
+  "hair": {
+    "style": "puffs",
+    "color": "#120d0a",
+    "accent": "#facc15"
+  },
+  "outfit": {
+    "top": {
+      "type": "polo",
+      "color": "#16a34a",
+      "trim": "#14532d",
+      "fit": "fitted",
+      "graphic": "emblem",
+      "graphic_color": "#fafaf9"
+    },
+    "bottom": {
+      "type": "trousers",
+      "color": "#1e293b"
+    },
+    "shoes": {
+      "type": "sneaker",
+      "color": "#facc15",
+      "sole": "#fafaf9"
+    }
+  },
+  "accessories": [
+    {
+      "type": "lanyard",
+      "color": "#facc15",
+      "accent": "#14532d"
+    }
+  ],
+  "signature_accessory": "lanyard",
+  "personality": {
+    "preset": "organised",
+    "summary": "The course rep. Lives inside the class WhatsApp group; every announcement is URGENT.",
+    "comedic_role": "bearer of bad news: test moved, venue changed, deadline is today",
+    "expression_tendencies": [
+      "focused",
+      "deadpan",
+      "annoyed",
+      "shouting"
+    ],
+    "signature_posture": "upright, phone held up, the other hand counting points",
+    "walking_style": "fast, upright, never stops typing",
+    "typical_reaction": "deadpan stare, then 'I posted it in the group'"
+  },
+  "silhouette": "Two big puffs with yellow ties on a square head, green faculty polo with an emblem, ID lanyard.",
+  "default_expression": "focused",
+  "voice": {
+    "speed": 1.12,
+    "pitch_hz": 210,
+    "energy": 0.35,
+    "emotional_range": 0.3,
+    "pause_style": "clipped",
+    "delivery": "brisk course-rep efficiency: quick, flat, unimpressed, every word an announcement",
+    "stability": 0.65,
+    "similarity": 0.75,
+    "style": 0.15,
+    "provider_voices": {
+      "elevenlabs": null
+    }
+  }
+}

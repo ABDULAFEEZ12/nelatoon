@@ -1,0 +1,10 @@
+{"id": "david", "name": "David", "height_m": 1.8, "build": "slim", "bust": 0.0,
+ "skin": "medium_deep",
+ "face": {"jaw": 0.8, "chin": 0.12, "cheek": 0.04, "cranium_back": 0.07, "nose_w": 0.035, "nose_l": 0.031, "lip_full": 1.0, "lip_color": "#5a3024", "iris": "#2f1b0f", "brow_thickness": 0.0048, "brow_arch": 0.003},
+ "hair": {"style": "locs", "color": "#1b130d", "length": 0.2},
+ "clothing": {"top": {"type": "tshirt", "color": "#f4f4f5", "material": "cotton"},
+              "bottom": {"type": "jeans", "color": "#18181b", "material": "denim"},
+              "shoes": {"type": "sneaker", "color": "#b91c1c"}},
+ "accessories": [],
+ "personality": "tech guy, fixes everyone's laptop, terrible at deadlines",
+ "default_expression": "neutral", "default_pose": "standing", "voice_id": null}

@@ -1,0 +1,66 @@
+{
+  "system": "toon-1",
+  "id": "kunle",
+  "name": "Kunle",
+  "role": "student (300L Accounting)",
+  "age_range": "20-22",
+  "gender": "male",
+  "height_m": 1.62,
+  "skin": "medium",
+  "body": {
+    "preset": "stocky"
+  },
+  "head": {
+    "shape": "round_block"
+  },
+  "face": {
+    "nose": "button",
+    "brow": "angled",
+    "iris": "#0b0706"
+  },
+  "hair": {
+    "style": "fade",
+    "color": "#16110d"
+  },
+  "outfit": {
+    "top": {
+      "type": "hoodie",
+      "color": "#7c3aed",
+      "trim": "#4c1d95",
+      "fit": "oversized"
+    },
+    "bottom": {
+      "type": "jeans",
+      "color": "#1e3a5f"
+    },
+    "shoes": {
+      "type": "sneaker",
+      "color": "#f5f5f4",
+      "sole": "#ef4444"
+    }
+  },
+  "accessories": [
+    {
+      "type": "headphones",
+      "color": "#111827",
+      "accent": "#22d3ee"
+    }
+  ],
+  "signature_accessory": "headphones",
+  "personality": {
+    "preset": "shortcut",
+    "summary": "Always looking for the shortcut: leaked questions, borrowed assignments, a 'guy'. Every shortcut costs double.",
+    "comedic_role": "schemer whose plans collapse in the last beat",
+    "expression_tendencies": [
+      "suspicious",
+      "smug",
+      "worried",
+      "shocked"
+    ],
+    "signature_posture": "slight hunch inside a big hoodie, eyes darting",
+    "walking_style": "quick shuffle, glancing over his shoulder",
+    "typical_reaction": "nervous grin, slowly backs out of frame"
+  },
+  "silhouette": "Shortest and roundest of the guys: oversized purple hoodie block with a hood bump at the back, round head with a clean fade, chunky sneakers.",
+  "default_expression": "suspicious"
+}

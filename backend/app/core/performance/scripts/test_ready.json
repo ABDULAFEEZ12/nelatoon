@@ -1,0 +1,35 @@
+{
+  "id": "test_ready",
+  "title": "You read for the test?",
+  "environment": "lecture_hall",
+  "aspect_ratio": "9:16",
+  "characters": ["tunde", "ngozi"],
+  "staging": "side_by_side",
+  "lead_in_s": 0.4,
+  "tail_s": 1.2,
+  "beats": [
+    {"id": "claim", "kind": "line", "character": "tunde", "text": "Test ke? Relax. I don read everything.",
+     "emotion": "smug", "energy": 0.65, "emphasis": ["everything"],
+     "camera": {"shot_type": "two_shot", "subject": "ngozi", "secondary": "tunde"}},
+    {"id": "question", "kind": "line", "character": "ngozi", "text": "Okay. Which course?",
+     "emotion": "deadpan", "energy": 0.3, "emphasis": ["Which"], "gap_before_s": 0.25,
+     "perform": [{"character": "tunde", "action": "idle", "emotion": "smug", "look_at": "ngozi"}],
+     "camera": {"shot_type": "close_up", "subject": "ngozi"}},
+    {"id": "blank", "kind": "pause", "duration_s": 1.3, "silence": true, "gap_before_s": 0.0,
+     "perform": [{"character": "tunde", "action": "think", "emotion": "worried"},
+                 {"character": "ngozi", "action": "idle", "emotion": "suspicious", "look_at": "tunde"}],
+     "camera": {"shot_type": "close_up", "subject": "tunde"}},
+    {"id": "answer", "kind": "line", "character": "tunde", "text": "Ehm... the one wey get... calculation?",
+     "emotion": "embarrassed", "energy": 0.3, "gap_before_s": 0.0},
+    {"id": "verdict", "kind": "reaction", "character": "ngozi", "reaction": "kiss_teeth", "gap_before_s": 0.3,
+     "perform": [{"character": "tunde", "action": "pause", "emotion": "embarrassed", "look_at": "ngozi"}],
+     "camera": {"shot_type": "wide", "subject": "ngozi", "secondary": "tunde"}}
+  ],
+  "cues": [
+    {"kind": "ambience", "sound": "ceiling_fan", "at": "start"},
+    {"kind": "ambience", "sound": "student_chatter", "at": "start", "gain_db": -3},
+    {"kind": "ambience", "sound": "generator_hum", "at": "start", "gain_db": -2},
+    {"kind": "sfx", "sound": "phone_notification", "at": "verdict.end", "offset_s": 0.12},
+    {"kind": "music", "sound": "sting_fail", "at": "verdict.end", "offset_s": 0.35}
+  ]
+}

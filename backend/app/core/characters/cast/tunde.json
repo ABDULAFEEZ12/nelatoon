@@ -1,0 +1,93 @@
+{
+  "system": "toon-1",
+  "id": "tunde",
+  "name": "Tunde",
+  "role": "student (200L Mechanical Engineering)",
+  "age_range": "19-21",
+  "gender": "male",
+  "height_m": 1.84,
+  "skin": "deep_warm",
+  "body": {
+    "preset": "lanky",
+    "overrides": {
+      "head": 0.255
+    }
+  },
+  "head": {
+    "shape": "tall_block"
+  },
+  "face": {
+    "nose": "small",
+    "brow": "thick",
+    "iris": "#0b0706"
+  },
+  "hair": {
+    "style": "high_top",
+    "color": "#120d0a",
+    "params": {
+      "height": 0.26
+    }
+  },
+  "outfit": {
+    "top": {
+      "type": "tshirt",
+      "color": "#f97316",
+      "trim": "#1e293b",
+      "fit": "oversized",
+      "graphic": "band",
+      "graphic_color": "#fafaf9"
+    },
+    "bottom": {
+      "type": "shorts",
+      "color": "#1e293b"
+    },
+    "shoes": {
+      "type": "slides",
+      "color": "#111827",
+      "sole": "#1f2937",
+      "sock": "#f8fafc"
+    }
+  },
+  "accessories": [
+    {
+      "type": "backpack",
+      "color": "#0d9488",
+      "accent": "#facc15",
+      "options": {
+        "wear": "left"
+      }
+    }
+  ],
+  "signature_accessory": "backpack",
+  "personality": {
+    "preset": "overconfident",
+    "summary": "Believes he can survive university without preparing. Relaxed, charming, always one step behind the deadline he says he has under control.",
+    "comedic_role": "the confident unprepared one: the joke lands on his face when reality arrives",
+    "expression_tendencies": [
+      "smug",
+      "happy",
+      "shocked",
+      "disbelief",
+      "embarrassed"
+    ],
+    "signature_posture": "chest out, leaning back, one-strap backpack, weight on one leg",
+    "walking_style": "slow swagger, arms loose, slides slapping",
+    "typical_reaction": "freezes mid-swagger, slow head turn to camera"
+  },
+  "silhouette": "Tallest of the cast: a tall flat-top block on a tall head, long legs in shorts, one-strap backpack sticking out on his left, slides. Readable as Tunde in solid black.",
+  "default_expression": "smug",
+  "voice": {
+    "speed": 0.9,
+    "pitch_hz": 108,
+    "energy": 0.6,
+    "emotional_range": 0.65,
+    "pause_style": "drawn_out",
+    "delivery": "relaxed Lagos campus confidence: slow, smiling, leans on words, sure of himself until he isn't",
+    "stability": 0.38,
+    "similarity": 0.75,
+    "style": 0.45,
+    "provider_voices": {
+      "elevenlabs": null
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{"id": "fatima", "name": "Fatima", "height_m": 1.65, "build": "average", "bust": 0.5,
+ "skin": "warm_brown",
+ "face": {"jaw": 0.75, "chin": 0.1, "cheek": 0.07, "cranium_back": 0.08, "nose_w": 0.03, "nose_l": 0.029, "lip_full": 1.05, "lip_color": "#6e3a2c", "iris": "#3a2416", "brow_thickness": 0.0042, "brow_arch": 0.005},
+ "hair": {"style": "headscarf", "color": "#0f766e"},
+ "clothing": {"top": {"type": "blouse", "color": "#f3e8d2", "material": "cotton"},
+              "bottom": {"type": "skirt", "color": "#1e3a5f", "material": "fabric"},
+              "shoes": {"type": "leather", "color": "#2b1d14"}},
+ "accessories": [],
+ "personality": "calm, kind, the one who actually reads the course outline",
+ "default_expression": "neutral", "default_pose": "standing", "voice_id": null}

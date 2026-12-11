@@ -1,0 +1,12 @@
+{
+ "canonical_library": {
+  "sha256": "c90fc93044e0c02c9034d923e3ba138455214aefcdde63fa5b1a2f06424b775d",
+  "motion": "MOTION amaka: onset spread 9.3 f, linear spacing 6.2%, longest dead hold 0 f, jitter 0, settles 2",
+  "staging": "STAGING amaka: outward looks max face-away 30 deg -> 30 deg (limit 45), eyeline cheated up to 0 deg on 0 frames"
+ },
+ "acting_notice": {
+  "sha256": "19937ce14c903853fef4293ec5201f642d0d8dcafddb6a8ac15c479856b6d445",
+  "motion": "MOTION amaka: onset spread 6.7 f, linear spacing 3.1%, longest dead hold 2 f, jitter 0, settles 3",
+  "staging": "STAGING amaka: outward looks max face-away 76 deg -> 45 deg (limit 45), eyeline cheated up to 31 deg on 49 frames"
+ }
+}

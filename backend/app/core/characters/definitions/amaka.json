@@ -1,0 +1,10 @@
+{"id": "amaka", "name": "Amaka", "height_m": 1.66, "build": "average", "bust": 0.6,
+ "skin": "medium_deep",
+ "face": {"jaw": 0.74, "chin": 0.1, "cheek": 0.07, "cranium_back": 0.08, "nose_w": 0.033, "nose_l": 0.028, "lip_full": 1.15, "lip_color": "#5a2e24", "iris": "#3b2314", "brow_thickness": 0.0042, "brow_arch": 0.0045},
+ "hair": {"style": "braids", "color": "#1a120c", "length": 0.34},
+ "clothing": {"top": {"type": "tshirt", "color": "#d4a017", "material": "cotton"},
+              "bottom": {"type": "jeans", "color": "#2b4a7a", "material": "denim"},
+              "shoes": {"type": "sneaker", "color": "#f5f5f4"}},
+ "accessories": [],
+ "personality": "focused, quietly funny, always a little behind on deadlines",
+ "default_expression": "neutral", "default_pose": "standing", "voice_id": null}

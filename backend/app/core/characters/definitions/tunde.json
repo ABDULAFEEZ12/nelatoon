@@ -1,0 +1,10 @@
+{"id": "tunde", "name": "Tunde", "height_m": 1.78, "build": "broad", "bust": 0.0,
+ "skin": "deep_warm",
+ "face": {"jaw": 0.84, "chin": 0.12, "cheek": 0.05, "cranium_back": 0.06, "nose_w": 0.038, "nose_l": 0.03, "lip_full": 1.1, "lip_color": "#4a271d", "iris": "#2a170c", "brow_thickness": 0.0055, "brow_arch": 0.003},
+ "hair": {"style": "low_cut", "color": "#0f0b08"},
+ "clothing": {"top": {"type": "shirt", "color": "#9cc3e6", "material": "cotton"},
+              "bottom": {"type": "trousers", "color": "#a38b62", "material": "cotton"},
+              "shoes": {"type": "leather", "color": "#4a2f1a"}},
+ "accessories": [],
+ "personality": "confident, dramatic, the class comedian",
+ "default_expression": "neutral", "default_pose": "standing", "voice_id": null}

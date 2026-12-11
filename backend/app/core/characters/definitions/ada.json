@@ -1,0 +1,10 @@
+{"id": "ada", "name": "Ada", "height_m": 1.62, "build": "slim", "bust": 0.45,
+ "skin": "medium",
+ "face": {"jaw": 0.72, "chin": 0.09, "cheek": 0.08, "cranium_back": 0.08, "nose_w": 0.031, "nose_l": 0.027, "lip_full": 1.1, "lip_color": "#6a3628", "iris": "#3f2516", "brow_thickness": 0.004, "brow_arch": 0.005},
+ "hair": {"style": "afro", "color": "#16100b"},
+ "clothing": {"top": {"type": "tshirt", "color": "#0f766e", "material": "cotton"},
+              "bottom": {"type": "skirt", "color": "#7c2d12", "material": "fabric"},
+              "shoes": {"type": "sandal", "color": "#3b2a1e"}},
+ "accessories": [],
+ "personality": "sharp, organised, unimpressed by excuses",
+ "default_expression": "neutral", "default_pose": "standing", "voice_id": null}

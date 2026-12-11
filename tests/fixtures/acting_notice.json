@@ -1,0 +1,259 @@
+{
+  "title": "Nelatoon acting test: Amaka notices a sound",
+  "logline": "Amaka is reading when a sound off-camera catches her attention; she looks, wonders, and goes back to her book.",
+  "aspect_ratio": "9:16",
+  "environment": {
+    "preset": "library",
+    "time_of_day": "day",
+    "description": "university library reading room"
+  },
+  "characters": [
+    {
+      "id": "amaka",
+      "name": "Amaka",
+      "ref": "amaka",
+      "role": "student",
+      "pose": "sitting",
+      "featured": true
+    },
+    {
+      "id": "chinedu",
+      "name": "Chinedu",
+      "ref": "chinedu",
+      "role": "student",
+      "pose": "sitting"
+    },
+    {
+      "id": "fatima",
+      "name": "Fatima",
+      "ref": "fatima",
+      "role": "student",
+      "pose": "sitting"
+    }
+  ],
+  "props": [
+    {
+      "id": "hero_desk",
+      "kind": "desk"
+    },
+    {
+      "id": "hero_chair",
+      "kind": "chair"
+    },
+    {
+      "id": "hero_book",
+      "kind": "open_book",
+      "color": "#7f1d1d"
+    },
+    {
+      "id": "hero_notebook",
+      "kind": "notebook",
+      "color": "#1d4ed8"
+    },
+    {
+      "id": "hero_pen",
+      "kind": "pen"
+    },
+    {
+      "id": "hero_laptop",
+      "kind": "laptop"
+    },
+    {
+      "id": "desk_b",
+      "kind": "desk"
+    },
+    {
+      "id": "chair_b",
+      "kind": "chair"
+    },
+    {
+      "id": "book_b",
+      "kind": "open_book",
+      "color": "#14532d"
+    },
+    {
+      "id": "desk_c",
+      "kind": "desk"
+    },
+    {
+      "id": "chair_c",
+      "kind": "chair"
+    },
+    {
+      "id": "notebook_c",
+      "kind": "notebook",
+      "color": "#be123c"
+    },
+    {
+      "id": "shelf_1",
+      "kind": "bookshelf"
+    },
+    {
+      "id": "shelf_2",
+      "kind": "bookshelf"
+    },
+    {
+      "id": "shelf_3",
+      "kind": "bookshelf"
+    }
+  ],
+  "relations": [
+    {
+      "subject_id": "hero_desk",
+      "relation": "on_floor",
+      "target_id": "floor"
+    },
+    {
+      "subject_id": "hero_chair",
+      "relation": "behind",
+      "target_id": "hero_desk"
+    },
+    {
+      "subject_id": "amaka",
+      "relation": "sitting_on",
+      "target_id": "hero_chair"
+    },
+    {
+      "subject_id": "hero_book",
+      "relation": "on_top_of",
+      "target_id": "hero_desk"
+    },
+    {
+      "subject_id": "hero_notebook",
+      "relation": "on_top_of",
+      "target_id": "hero_desk"
+    },
+    {
+      "subject_id": "hero_pen",
+      "relation": "on_top_of",
+      "target_id": "hero_notebook"
+    },
+    {
+      "subject_id": "hero_laptop",
+      "relation": "on_top_of",
+      "target_id": "hero_desk"
+    },
+    {
+      "subject_id": "amaka",
+      "relation": "in_front_of",
+      "target_id": "shelf_1"
+    },
+    {
+      "subject_id": "desk_b",
+      "relation": "on_floor",
+      "target_id": "floor"
+    },
+    {
+      "subject_id": "chair_b",
+      "relation": "behind",
+      "target_id": "desk_b"
+    },
+    {
+      "subject_id": "chinedu",
+      "relation": "sitting_on",
+      "target_id": "chair_b"
+    },
+    {
+      "subject_id": "book_b",
+      "relation": "on_top_of",
+      "target_id": "desk_b"
+    },
+    {
+      "subject_id": "desk_c",
+      "relation": "on_floor",
+      "target_id": "floor"
+    },
+    {
+      "subject_id": "chair_c",
+      "relation": "behind",
+      "target_id": "desk_c"
+    },
+    {
+      "subject_id": "fatima",
+      "relation": "sitting_on",
+      "target_id": "chair_c"
+    },
+    {
+      "subject_id": "notebook_c",
+      "relation": "on_top_of",
+      "target_id": "desk_c"
+    },
+    {
+      "subject_id": "shelf_1",
+      "relation": "against",
+      "target_id": "wall_back"
+    },
+    {
+      "subject_id": "shelf_2",
+      "relation": "against",
+      "target_id": "wall_back"
+    },
+    {
+      "subject_id": "shelf_3",
+      "relation": "against",
+      "target_id": "wall_right"
+    }
+  ],
+  "shots": [
+    {
+      "id": "notice",
+      "description": "Static medium on Amaka: she hears something off to her left, looks, holds, returns to reading.",
+      "duration_s": 4.5,
+      "camera": {
+        "shot_type": "medium",
+        "subject_id": "amaka",
+        "movement": "static"
+      },
+      "actions": [
+        {
+          "actor_id": "amaka",
+          "type": "read",
+          "start_s": 0.0,
+          "duration_s": 1.1,
+          "emotion": "focused"
+        },
+        {
+          "actor_id": "amaka",
+          "type": "notice",
+          "start_s": 1.1,
+          "duration_s": 2.0,
+          "to": [
+            3.0,
+            1.2
+          ],
+          "emotion": "surprised"
+        },
+        {
+          "actor_id": "amaka",
+          "type": "pause",
+          "start_s": 1.75,
+          "duration_s": 1.35,
+          "emotion": "thoughtful"
+        },
+        {
+          "actor_id": "amaka",
+          "type": "read",
+          "start_s": 3.3,
+          "duration_s": 1.2,
+          "emotion": "focused"
+        },
+        {
+          "actor_id": "chinedu",
+          "type": "read",
+          "start_s": 0.0,
+          "duration_s": 4.5
+        },
+        {
+          "actor_id": "fatima",
+          "type": "write",
+          "start_s": 0.0,
+          "duration_s": 4.5
+        }
+      ]
+    }
+  ],
+  "lighting": {
+    "preset": "soft_day",
+    "mood": "calm sunlit afternoon"
+  }
+}

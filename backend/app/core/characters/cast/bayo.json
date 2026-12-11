@@ -1,0 +1,74 @@
+{
+  "system": "toon-1",
+  "id": "bayo",
+  "name": "Bayo",
+  "role": "fresher (100L Computer Science)",
+  "age_range": "16-18",
+  "gender": "male",
+  "height_m": 1.56,
+  "skin": "deep",
+  "body": {
+    "preset": "small"
+  },
+  "head": {
+    "shape": "round_block"
+  },
+  "face": {
+    "nose": "small",
+    "brow": "arched",
+    "iris": "#0b0706",
+    "overrides": {
+      "eye_size": 0.09
+    }
+  },
+  "hair": {
+    "style": "twists",
+    "color": "#120d0a"
+  },
+  "outfit": {
+    "top": {
+      "type": "tshirt",
+      "color": "#0ea5e9",
+      "trim": "#0369a1",
+      "fit": "oversized",
+      "graphic": "emblem",
+      "graphic_color": "#fde047"
+    },
+    "bottom": {
+      "type": "jeans",
+      "color": "#3b5b8c"
+    },
+    "shoes": {
+      "type": "sneaker",
+      "color": "#22c55e",
+      "sole": "#fafaf9"
+    }
+  },
+  "accessories": [
+    {
+      "type": "backpack",
+      "color": "#facc15",
+      "accent": "#ef4444",
+      "options": {
+        "wear": "both"
+      }
+    }
+  ],
+  "signature_accessory": "backpack",
+  "personality": {
+    "preset": "anxious",
+    "summary": "A fresher who still believes everything seniors told him about university.",
+    "comedic_role": "the believer: falls for every campus myth",
+    "expression_tendencies": [
+      "worried",
+      "excited",
+      "surprised",
+      "shocked"
+    ],
+    "signature_posture": "small, both backpack straps gripped, eyes wide",
+    "walking_style": "small quick steps, looking at every sign",
+    "typical_reaction": "jumps back, eyes huge"
+  },
+  "silhouette": "Smallest of the cast: round head with upward twists, giant yellow backpack worn on both shoulders, oversized sky-blue tee.",
+  "default_expression": "worried"
+}

@@ -1,0 +1,70 @@
+{
+  "system": "toon-1",
+  "id": "zainab",
+  "name": "Zainab",
+  "role": "student (300L Law)",
+  "age_range": "20-22",
+  "gender": "female",
+  "height_m": 1.64,
+  "skin": "warm_brown",
+  "body": {
+    "preset": "student",
+    "bust": 0.4
+  },
+  "head": {
+    "shape": "soft_oval"
+  },
+  "face": {
+    "nose": "small",
+    "brow": "arched",
+    "iris": "#0b0706"
+  },
+  "hair": {
+    "style": "hijab",
+    "color": "#14100d",
+    "accent": "#0f766e"
+  },
+  "outfit": {
+    "top": {
+      "type": "shirt",
+      "color": "#f5efe0",
+      "trim": "#0f766e",
+      "fit": "regular"
+    },
+    "bottom": {
+      "type": "skirt",
+      "color": "#334155"
+    },
+    "shoes": {
+      "type": "loafer",
+      "color": "#3f2a1d",
+      "sole": "#1c1917"
+    }
+  },
+  "accessories": [
+    {
+      "type": "glasses",
+      "color": "#111827",
+      "options": {
+        "frame": "round"
+      }
+    }
+  ],
+  "signature_accessory": "glasses",
+  "personality": {
+    "preset": "observant",
+    "summary": "Sharp, calm, sees the disaster coming three scenes early and says so once.",
+    "comedic_role": "the straight woman: her side-eye is the punchline",
+    "expression_tendencies": [
+      "deadpan",
+      "suspicious",
+      "disappointed",
+      "smug"
+    ],
+    "signature_posture": "upright, arms folded, head tilted",
+    "walking_style": "brisk and direct",
+    "typical_reaction": "slow side-eye to camera, 'I told you'"
+  },
+  "silhouette": "Teal hijab block framing the face and falling to the shoulders, round glasses, cream shirt over a slate skirt.",
+  "default_expression": "neutral"
+}

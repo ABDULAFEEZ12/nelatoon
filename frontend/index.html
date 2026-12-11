@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nelavista Studio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Nelavista <span>Animation Studio</span></h1>
+  <div id="health" class="muted">checking…</div>
+  <button id="theme" class="ghost" title="Toggle theme">◐</button>
+</header>
+
+<main>
+  <aside>
+    <h2>Jobs</h2>
+    <ul id="jobs"></ul>
+  </aside>
+
+  <section class="col">
+    <div class="card">
+      <label>Project name <input id="project" value="Nelavista test"></label>
+      <label>Story / prompt
+        <textarea id="prompt" rows="5" placeholder="A Nigerian university student remembers an assignment at 11:58 PM…"></textarea>
+      </label>
+      <div class="row">
+        <label>Aspect
+          <select id="aspect"><option>16:9</option><option>9:16</option><option>1:1</option></select>
+        </label>
+        <label>Length (s) <input id="duration" type="number" min="2" max="120" placeholder="auto"></label>
+      </div>
+      <div class="row">
+        <button id="generate">Generate Scene</button>
+        <button id="smoke" class="ghost" title="Fixed floor + cube + sphere scene, no AI">Run Blender test</button>
+      </div>
+    </div>
+
+    <div class="card" id="statusCard" hidden>
+      <div class="row between">
+        <strong id="jobTitle"></strong>
+        <span id="status" class="pill"></span>
+      </div>
+      <div class="bar"><div id="bar"></div></div>
+      <div id="message" class="muted"></div>
+      <div id="error" class="error" hidden></div>
+      <div class="row">
+        <button id="renderPreview" disabled>Render preview</button>
+        <button id="renderFinal" class="ghost" disabled>Render final</button>
+        <button id="retry" class="ghost" hidden>Retry</button>
+        <button id="replan" class="ghost" hidden>Re-plan with AI</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="col wide">
+    <div class="card">
+      <h2>Output</h2>
+      <video id="video" controls hidden></video>
+      <div id="noVideo" class="muted">No video yet.</div>
+    </div>
+    <div class="card">
+      <h2>Scene preview <span class="muted small">(one still per shot)</span></h2>
+      <div id="previews" class="grid"></div>
+    </div>
+    <div class="card">
+      <details><summary>Scene plan (AI output)</summary><pre id="plan"></pre></details>
+      <details><summary>Job log</summary><pre id="log"></pre></details>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

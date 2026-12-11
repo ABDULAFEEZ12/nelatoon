@@ -1,0 +1,10 @@
+{
+ "canonical_library": {
+  "sha256": "a808c718524b7a9b92c6be632fc345692879a93fcbf50fb5d61a8e02f5880dcc",
+  "motion": "MOTION amaka: onset spread 9.3 f, linear spacing 6.2%, longest dead hold 0 f, jitter 0, settles 2"
+ },
+ "acting_notice": {
+  "sha256": "d28d9c0e0039058a758abf77f3041a3a3c429fd2a330adfbd2896ebf399f7660",
+  "motion": "MOTION amaka: onset spread 10.0 f, linear spacing 3.0%, longest dead hold 0 f, jitter 0, settles 3"
+ }
+}

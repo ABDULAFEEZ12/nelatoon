@@ -1,0 +1,61 @@
+{
+  "system": "toon-1",
+  "id": "emeka",
+  "name": "Emeka",
+  "role": "student (400L Political Science)",
+  "age_range": "22-24",
+  "gender": "male",
+  "height_m": 1.8,
+  "skin": "rich",
+  "body": {
+    "preset": "broad"
+  },
+  "head": {
+    "shape": "strong_jaw"
+  },
+  "face": {
+    "nose": "wide",
+    "brow": "thick",
+    "iris": "#0b0706"
+  },
+  "hair": {
+    "style": "low_cut",
+    "color": "#100b08"
+  },
+  "outfit": {
+    "top": {
+      "type": "jersey",
+      "color": "#dc2626",
+      "trim": "#fafaf9",
+      "fit": "regular",
+      "graphic": "stripes",
+      "graphic_color": "#fafaf9"
+    },
+    "bottom": {
+      "type": "trousers",
+      "color": "#111827"
+    },
+    "shoes": {
+      "type": "sneaker",
+      "color": "#fafaf9",
+      "sole": "#111827"
+    }
+  },
+  "accessories": [],
+  "personality": {
+    "preset": "connector",
+    "summary": "Knows somebody in every office. 'I'll sort it' - and somehow, usually, he does.",
+    "comedic_role": "the fixer: the joke is always who he calls",
+    "expression_tendencies": [
+      "happy",
+      "smug",
+      "excited",
+      "laughing"
+    ],
+    "signature_posture": "chest out, shoulders wide, big open gestures",
+    "walking_style": "bouncy, greets everyone",
+    "typical_reaction": "'I know a guy' grin, phone already out"
+  },
+  "silhouette": "Widest frame of the cast: broad red jersey block with white stripes, strong square jaw, clean low cut.",
+  "default_expression": "happy"
+}
